@@ -1,0 +1,20 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "inorobot-control"
+version = "0.2.0"
+description = "Independent Python client for the Inovance remote Ethernet interface"
+requires-python = ">=3.10"
+license = {file = "LICENSE"}
+readme = "README.md"
+
+[project.scripts]
+inorobot = "inorobot.__main__:main"
+
+[tool.setuptools]
+packages = ["inorobot"]
+
+[tool.setuptools.package-data]
+inorobot = ["commands.tsv", "desktop.ps1", "AccessibleControls.cs"]

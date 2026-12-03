@@ -1,0 +1,272 @@
+﻿分类,命令,交互终端语法,功能说明,手册附录2序号,对应C函数
+查询,Get_ActiveMechUnit,Get_ActiveMechUnit,获取手动模式运动的激活机械单元,25,IMC100_Get_ActiveMechUnit
+查询,Get_TeachCoordinate,Get_TeachCoordinate,获取手动模式运动协调开关,27,IMC100_Get_TeachCoordinate
+查询,Get_DynamicBrake,Get_DynamicBrake,获取的当前动态制动开关状态,30,IMC100_Get_DynamicBrake
+查询,IMC100_Get_IndCMoveSts,IMC100_Get_IndCMoveSts <参数1> <参数2>,查询独立轴连续运动切换状态,52,IMC100_Get_IndCMoveSts
+查询,Get_IndResetSts,Get_IndResetSts <参数1> <参数2>,查询独立轴重置状态,53,IMC100_Get_IndResetSts
+查询,Get_MotionStsExceptIndAxis,Get_MotionStsExceptIndAxis,查询除独立轴以外的机器人运动状态,54,IMC100_Get_MotionStsExceptIndAxis
+查询,Get_RobPHere,Get_RobPHere,获取当前位置,55,IMC100_Get_RobPosHere
+查询,Get_RobJPHere,Get_RobJPHere,获取当前关节位置,56,IMC100_Get_RobJPosHere
+查询,Get_ActiveMechUnitPos,Get_ActiveMechUnitPos,获取激活的机械单元的位置,58,IMC100_Get_ActiveMechUnitPos
+查询,Get_PosHerePulse,Get_PosHerePulse,查询当前位置点的脉冲值,59,IMC100_Get_PosHerePulse
+查询,Get_RobJToRobP,Get_RobJToRobP <组合参数1> <组合参数2> <组合参数3>,根据关节点计算位置点,60,IMC100_Get_RobJToRobP
+查询,Get_RobPToRobJ,Get_RobPToRobJ <组合参数1> <组合参数2> <组合参数3> <组合参数4>,根据位置点计算关节点,61,IMC100_Get_RobPToRobJ
+查询,Get_FixWobjRobP,Get_FixWobjRobP <组合参数1> <组合参数2> <组合参数3> <参数4>,"计算世界坐标系下的某一个的位置在指定的非夹持的固定工件 (RobHold=0, UFFix=1) 坐标系下的位置",62,IMC100_Get_FixWobjRobP
+查询,Get_RobHoldWobjRobP,Get_RobHoldWobjRobP <组合参数1> <组合参数2> <组合参数3> <参数4> <组合参数5> <组合参数6> <组合参数7>,"计算世界坐标系下的某一个的位置在指定的夹持工件 (RobHold=1, UFFix=1) 坐标系下的位置",63,IMC100_Get_RobHoldWobjRobP
+查询,Get_OffsetJ_RobJP,Get_OffsetJ_RobJP <组合参数1> <组合参数2> <组合参数3>,查询关节点偏移后的点位,64,IMC100_Get_OffsetJ_RobJP
+查询,Get_Offset_RobP,Get_Offset_RobP <组合参数1> <组合参数2> <组合参数3> <组合参数4>,查询工件坐标系下偏移后的点位,65,IMC100_Get_Offset_RobP
+查询,Get_OffsetT_RobP,Get_OffsetT_RobP <组合参数1> <组合参数2> <组合参数3> <组合参数4>,查询工具坐标系下偏移后的点位,66,IMC100_Get_OffsetT_RobP
+查询,Get_SysErrSts,Get_SysErrSts,查询系统当前故障状态,67,IMC100_Get_SysErrSts
+查询,Get_SysErr,Get_SysErr,查询系统故障码,68,IMC100_Get_SysErr
+查询,Get_TaskPrgPath,Get_TaskPrgPath <参数1>,查询任务通道程序的路径,69,IMC100_Get_TaskPrgPath
+查询,Get_TaskRunSts,Get_TaskRunSts <任务号>,查询任务通道的运行状态,70,IMC100_Get_TaskRunSts
+查询,Get_TaskProgramLine,Get_TaskProgramLine <参数1>,查询指定任务通道的处理行号,71,IMC100_Get_TaskProgramLine
+查询,Get_CurMotionLine,Get_CurMotionLine,查询当前执行的运动指令行号,72,IMC100_Get_CurMotionLine
+查询,Get_InitSts,Get_InitSts,查询系统初始化状态,73,IMC100_Get_InitSts
+查询,Get_AccRamp,Get_AccRamp,查询数据流模式运动段的加加速度,74,IMC100_Get_AccRamp
+查询,Get_RapidMove,Get_RapidMove <参数1>,查询当前运动类型最优轨迹开关,75,IMC100_Get_RapidMove
+查询,Get_FlyMode,Get_FlyMode <参数1>,查询运动指令过渡模式,76,IMC100_Get_FlyMode
+查询,Get_FlyPress,Get_FlyPress,查询固定路径的过渡应力,77,IMC100_Get_FlyPress
+查询,Get_CoordType,Get_CoordType,查询当前坐标系类型,78,IMC100_Get_CoordType
+查询,Get_Vel,Get_Vel,查询当前速度等级,79,IMC100_Get_Vel
+查询,Get_Mode,Get_Mode,查询系统当前运行模式,80,IMC100_Get_Mode
+查询,Get_DsMode,Get_DsMode,查询数据流模式是否开启,81,IMC100_Get_DsMode
+查询,Get_InchMode,Get_InchMode,查询寸动模式,82,IMC100_Get_InchMode
+查询,Get_SlewMode,Get_SlewMode,查询 Scara 机器人 J4 或标准 6 关节机器人的 J6 旋转优化方式,83,IMC100_Get_SlewMode
+查询,Get_EStopSts,Get_EStopSts,查询当前急停状态,84,IMC100_Get_EStopSts
+查询,Get_MotorSts,Get_MotorSts,查询当前电机使能状态,85,IMC100_Get_MotorSts
+查询,Get_MotionSts,Get_MotionSts,查询当前机器人运动状态,86,IMC100_Get_MotionSts
+查询,Get_SysMode,Get_SysMode,查询系统当前模式,87,IMC100_Get_SysMode
+查询,Get_PrgRunTime,Get_PrgRunTime,查询工程运行时间,88,IMC100_Get_PrgRunTime
+查询,Get_CurCmdNum,Get_CurCmdNum,查询当前发送成功的运动指令的编号,89,IMC100_Get_CurCmdNum
+查询,Get_CurCmdSts,Get_CurCmdSts,查询当前运动指令实际完成状态（是否到位）,90,IMC100_Get_CurCmdSts
+查询,Get_CurCmdCacheNum,Get_CurCmdCacheNum,查询当前缓存区运动数据的数量,91,IMC100_Get_CurCmdCacheNum
+查询,Get_CmdSts,Get_CmdSts <参数1>,查询指定编号的运动指令实际完成状态,92,IMC100_Get_CmdSts
+查询,Get_DINum,Get_DINum,查询系统当前 DI 的总数,93,IMC100_Get_DINum
+查询,Get_DONum,Get_DONum,查询系统当前 DO 的总数,94,IMC100_Get_DONum
+查询,Get_ADNum,Get_ADNum,查询系统当前 AD 模拟输入端口的总数,95,IMC100_Get_ADNum
+查询,Get_DANum,Get_DANum,查询系统当前 DA 模拟输出端口的总数,96,IMC100_Get_DANum
+查询,Get_DI,Get_DI <输入索引>,查询 DI 的状态,97,IMC100_Get_DI
+查询,Get_DIGroup,Get_DIGroup <参数1>,查询 DI 组状态,98,IMC100_Get_DIGroup
+查询,Get_AD,Get_AD <参数1>,查询 AD 的输入值,99,IMC100_Get_AD
+查询,Get_DOCfg,Get_DOCfg <参数1>,查询 DO 的配置权,100,IMC100_Get_DOCfg
+查询,Get_DOGroupCfg,Get_DOGroupCfg <参数1>,查询 DO 组的配置权,101,IMC100_Get_DOGroupCfg
+查询,Get_DO,Get_DO <输出索引>,查询 DO 的输出状态,102,IMC100_Get_DO
+查询,Get_DOGroup,Get_DOGroup <参数1>,查询一组 DO 状态,103,IMC100_Get_DOGroup
+查询,Get_DACfg,Get_DACfg <参数1>,查询 DA 的配置权,104,IMC100_Get_DACfg
+查询,Get_DA,Get_DA <参数1>,查询 DA 的输出值,105,IMC100_Get_DA
+查询,Get_DevSts,Get_DevSts,查询系统设备的连接情况,106,IMC100_Get_DevSts
+查询,Get_FwVersion,Get_FwVersion,查询系统控制器软件版本,107,IMC100_Get_FwVersion
+查询,Get_SysTime,Get_SysTime,查询系统当前时间,108,IMC100_Get_SysTime
+查询,Get_RobotType,Get_RobotType,查询系统当前机型,109,IMC100_Get_RobotType
+查询,Get_ArmType,Get_ArmType <组合参数1>,查询关节坐标值对应的臂参数,110,IMC100_Get_ArmType
+查询,Get_ServoSts,Get_ServoSts,查询伺服故障状态,111,IMC100_Get_ServoSts
+查询,Get_ServoErr,Get_ServoErr <参数1>,查询单个伺服的故障码,112,IMC100_Get_ServoErr
+查询,Get_StrPara,Get_StrPara,查询结构参数,113,IMC100_Get_StrPara
+查询,Get_StrParaComp,Get_StrParaComp,查询结构补偿参数,115,IMC100_Get_StrParaComp
+查询,Get_RdctRatio,Get_RdctRatio,查询减速比,117,IMC100_Get_RdctRatio
+查询,Get_CpParaM,Get_CpParaM,查询主耦合参数,119,IMC100_Get_CpParaM
+查询,Get_CpParaS,Get_CpParaS,查询从耦合参数,121,IMC100_Get_CpParaS
+查询,Get_HomeJPos,Get_HomeJPos <参数1>,查询指定工作原点,123,IMC100_Get_HomeJPos
+查询,Get_ZeroPos,Get_ZeroPos,查询绝对零点值,125,IMC100_Get_ZeroPos
+查询,Get_InchStep,Get_InchStep,查询寸动步长的等级,127,IMC100_Get_InchStep
+查询,Get_StepMotionJ,Get_StepMotionJ,查询寸动的自定义关节步长,128,IMC100_Get_StepMotionJ
+查询,Get_StepMotionL,Get_StepMotionL,查询寸动的自定义线性步长,130,IMC100_Get_StepMotionL
+查询,Get_StepMotionR,Get_StepMotionR,查询寸动的自定义姿态步长,132,IMC100_Get_StepMotionR
+查询,Get_TeachVelLimJ,Get_TeachVelLimJ,查询手动模式运动时关节速度限制,134,IMC100_Get_TeachVelLimJ
+查询,Get_TeachVelLimL,Get_TeachVelLimL,查询手动模式运动时直角坐标下速度限制,136,IMC100_Get_TeachVelLimL
+查询,Get_TeachAccLimJ,Get_TeachAccLimJ,查询手动模式运动时关节加速度限制,138,IMC100_Get_TeachAccLimJ
+查询,Get_TeachAccLimL,Get_TeachAccLimL,查询手动模式运动时直角坐标下加速度限制,140,IMC100_Get_TeachAccLimL
+查询,Get_RunVelLimJ,Get_RunVelLimJ,查询运行关节速度限制,142,IMC100_Get_RunVelLimJ
+查询,Get_RunVelLimL,Get_RunVelLimL,查询运行直角坐标下速度限制,144,IMC100_Get_RunVelLimL
+查询,Get_RunAccLimJ,Get_RunAccLimJ,查询运行关节加速度限制,146,IMC100_Get_RunAccLimJ
+查询,Get_RunAccLimL,Get_RunAccLimL,查询运行直角坐标下加速度限制,148,IMC100_Get_RunAccLimL
+查询,Get_StopDecLimJ,Get_StopDecLimJ,查询停止关节减速度限制,150,IMC100_Get_StopDecLimJ
+查询,Get_StopDecLimL,Get_StopDecLimL,查询停止直角坐标下减速度限制,152,IMC100_Get_StopDecLimL
+查询,Get_ZonePara,Get_ZonePara,查询过渡精度参数,154,IMC100_Get_ZonePara
+查询,Get_AxisNLim,Get_AxisNLim <参数1>,查询 指定轴负限位,156,IMC100_Get_AxisNLim
+查询,Get_AxisPLim,Get_AxisPLim <参数1>,查询 指定轴正限位,158,IMC100_Get_AxisPLim
+查询,Get_ToolData,Get_ToolData <参数1>,查询工具坐标系参数,160,IMC100_Get_ToolData
+查询,Get_WobjData,Get_WobjData <参数1>,查询工件坐标系参数,162,IMC100_Get_WobjData
+查询,Get_ToolCNum,Get_ToolCNum,查询当前工具坐标系号,164,IMC100_Get_ToolCNum
+查询,Get_WobjNum,Get_WobjNum,查询系统当前激活工件号,166,IMC100_Get_WobjNum
+查询,Get_Interf,Get_Interf <参数1>,查询指定干涉区 边界坐标,169,IMC100_Get_Interf
+查询,Get_CurInterf,Get_CurInterf,查询当前激活的干涉区编号,171,IMC100_Get_CurInterf
+查询,Get_JumpPara,Get_JumpPara,查询当前跳跃运动的高度参数,173,IMC100_Get_JumpPara
+查询,Get_PalletPara,Get_PalletPara,查询托盘参数,175,IMC100_Get_PalletPara
+查询,Get_PalletRobP,Get_PalletRobP <组合参数1> <组合参数2> <组合参数3> <组合参数4> <组合参数5> <组合参数6> <组合参数7> <组合参数8> <组合参数9> <组合参数10>,查询对应的托盘点位,178,IMC100_Get_Pallet_RobP
+查询,Get_Pallet4RobP,Get_Pallet4RobP <组合参数1> <组合参数2> <组合参数3> <组合参数4> <组合参数5> <组合参数6> <组合参数7> <组合参数8> <组合参数9> <组合参数10> <组合参数11> <组合参数12> <组合参数13>,查询对应的托盘点位,179,IMC100_Get_Pallet4_RobP
+查询,Get_RobJP,Get_RobJP <参数1>,查询 JP 关节位置点的关节位置参数,182,IMC100_Get_RobJP
+查询,Get_RobP,Get_RobP <参数1>,查询 P 位置点的位置参数,185,IMC100_Get_RobP
+查询,Get_RobPFromFile,Get_RobPFromFile <参数1> <参数2>,查询 指定文件的 P 位置点的位置参数,187,IMC100_Get_RobPFromFile
+查询,Get_CurRobPFileName,Get_CurRobPFileName,查询控制器当前加载的全局点文件名称,189,IMC100_Get_CurRobPFileName
+查询,Get_RobP_Label,Get_RobP_Label <参数1>,查询全局位置点标签信息,192,IMC100_Get_RobP_Label
+查询,Get_RobJP_Label,Get_RobJP_Label <参数1>,查询全局关节点标签信息,193,IMC100_Get_RobJP_Label
+查询,Get_RobLP_Label,Get_RobLP_Label <参数1> <参数2> <参数3>,查询局部位置点标签信息,194,IMC100_Get_RobLP_Label
+查询,Get_SpeedLimitSwitch,Get_SpeedLimitSwitch,查询控制器限速开关状态,195,IMC100_Get_SpeedLimitSwitch
+查询,Get_PR,Get_PR <参数1>,查询全局偏移变量 PR,197,IMC100_Get_PRVar
+查询,Get_B,Get_B <参数1>,查询全局数值变量 B 的值,199,IMC100_Get_B
+查询,Get_R,Get_R <参数1>,查询全局数值变量 R 的值,201,IMC100_Get_R
+查询,Get_D,Get_D <参数1>,查询全局数值变量 D 的值,203,IMC100_Get_D
+查询,Get_ModbusCoil,Get_ModbusCoil <参数1> <参数2>,读取指定地址的 Modbus 线圈,205,IMC100_Get_ModbusCoil
+查询,Get_ModbusReg,Get_ModbusReg <参数1> <参数2> <参数3>,读取指定地址的 Modbus 寄存器,207、209,IMC100_Get_ModbusRegUshort、IMC100_Get_ModbusRegFloat
+查询,Get_PlcVar,Get_PlcVar <参数1> <参数2>,查询 PLC Byte 型变量的值,211、212、213、214,IMC100_Get_PlcVarByte、IMC100_Get_PlcVarInt、IMC100_Get_PlcVarDInt、IMC100_Get_PlcVarLReal
+查询,Get_UserAlarm,Get_UserAlarm <参数1>,查询指定的自定义报警的内容,215,IMC100_Get_UserAlarm
+查询,Get_Print,Get_Print,查询控制器打印信息，包括程序 print 指令的打印内容和系统错误提示内容,217,IMC100_Get_Print
+查询,CurCtrlDev,CurCtrlDev,查询当前控制权所属设备,218,IMC100_CurCtrlDev
+查询,CurPermit,CurPermit,查询当前拥有控制权许可的 API 网络设备,219,IMC100_CurPermit
+查询,CurUserType,CurUserType,查询当前用户的模式,222,IMC100_CurUserType
+查询,Get_LatchSts,Get_LatchSts,查询锁存功能开启状态,227,IMC100_Get_LatchSts
+查询,Get_LatchSum,Get_LatchSum,查询锁存位置点的总数,228,IMC100_Get_LatchSum
+查询,Get_LatchRobP,Get_LatchRobP <参数1>,读取对应锁存点的位置参数,229,IMC100_Get_LatchRobP
+查询,Get_CollModeAndAction,Get_CollModeAndAction,读取数据流模式或工程指令的碰撞检测功能开关以及碰撞报警后触发的动作,232,IMC100_Get_CollModeAndAction
+查询,Get_AxisCollMode,Get_AxisCollMode <参数1>,读取数据流模式或工程指令的单轴碰撞检测开关,234,IMC100_Get_AxisCollMode
+查询,Get_AxisCollLevel,Get_AxisCollLevel <参数1>,读取数据流模式或工程指令的单轴碰撞检测灵敏度,236,IMC100_Get_AxisCollLevel
+查询,Get_TeachModeCollAction,Get_TeachModeCollAction,读取手动模式的碰撞报警后触发的动作,238,IMC100_Get_TeachModeCollAction
+查询,Get_TeachModeAxisCollLevel,Get_TeachModeAxisCollLevel <参数1>,读取手动模式的碰撞检测灵敏度,240,IMC100_Get_TeachModeAxisCollLevel
+查询,Get_PlayBackModeCollAction,Get_PlayBackModeCollAction,读取自动模式的碰撞报警后触发的动作,242,IMC100_Get_PlayBackModeCollAction
+查询,Get_PlayBackModeAxisCollLevel,Get_PlayBackModeAxisCollLevel <参数1>,读取自动模式的碰撞检测灵敏度,244,IMC100_Get_PlayBackModeAxisCollLevel
+查询,Get_RobotAxisNum,Get_RobotAxisNum,读取机器人当前本体轴数,245,IMC100_Get_RobotAxisNum
+查询,Get_BindTcpSpeedValue,Get_BindTcpSpeedValue <参数1>,得到输入的 DA index 的设置数据,247,IMC100_Get_BindTcpSpeedValue
+查询,Get_TcpSpeedDAOutAndVel,Get_TcpSpeedDAOutAndVel <参数1>,DA 输出的数据与线速度值,249,IMC100_Get_TcpSpeedDAOutAndVel
+查询,Get_TraceRecoverMode,Get_TraceRecoverMode,获取轨迹恢复阈值设置模式,251,IMC100_Get_TraceRecoverMode
+查询,Get_VarTraceRecoverParams,Get_VarTraceRecoverParams <参数1>,获得自动或手动下，轨迹恢复阈值参数,253,IMC100_Get_VarTraceRecoverParams
+查询,Get_InterferZoneActStat,Get_InterferZoneActStat,获取所有干涉区激活状态,259,IMC100_Get_InterferZoneActStat
+查询,Get_InterferZonePara,Get_InterferZonePara <参数1>,获取指定干涉区的参数,261,IMC100_Get_InterferZonePara
+查询,Get_InterferToolActNum,Get_InterferToolActNum,获取所有干涉区激活状态,263,IMC100_Get_InterferToolActNum
+查询,Get_InterferToolPara,Get_InterferToolPara <参数1>,获取指定监控对象的参数,265,IMC100_Get_InterferToolPara
+查询,Get_CollDist,Get_CollDist,读取数据流模式下碰撞报警后的回退距离,269,IMC100_Get_CollDist
+查询,Get_TeachModeCollDist,Get_TeachModeCollDist,读取手动模式下碰撞报警后的回退距离,271,IMC100_Get_TeachModeCollDist
+查询,Get_PlayBackModeCollDist,Get_PlayBackModeCollDist,读取自动模式下碰撞报警后的回退距离,273,IMC100_Get_PlayBackModeCollDist
+查询,get_acc,get_acc,获取全局加速度,276,
+查询,get_gripload,get_gripload,获取夹持负载编号,278,IMC100_Get_GripLoad
+查询,Get_DiagnosisItem,Get_DiagnosisItem <参数1>,读取系统诊断启动参数,280,IMC100_Get_DiagnosisItem
+查询,Get_DiagnosisSave,Get_DiagnosisSave,读取系统诊断保存进度,282,IMC100_Get_DiagnosisSave
+查询,get_offsetref_robp,get_offsetref_robp <组合参数1> <组合参数2> / get_offsetref_robp <组合参数1> <组合参数2> <组合参数3>,按参考坐标计算偏移后的位姿,283、284,IMC100_Get_OffsetRefnotJPos_RobP、IMC100_Get_OffsetRef_RobP
+查询,get_offsetmode,get_offsetmode,读取偏移求解方式,286,IMC100_Get_OffSetMode
+查询,Get_SupplementaryStrParamComp,Get_SupplementaryStrParamComp,查询补偿参数,285,IMC100_Get_SupplementaryStrParamComp
+控制,EStop,EStop ON / EStop OFF,设置控制器急停开关状态,3,IMC100_EmergStop
+控制,Motor,Motor ON / Motor OFF,设置电机使能状态,4,IMC100_MotorEnable
+控制,ResetErr,ResetErr,复位控制器故障,5,IMC100_ResetErr
+控制,Set_Mode,Set_Mode <参数1>,设置系统运行模式,6,IMC100_Set_Mode
+控制,Prg,Prg Start / Prg Stop,启动、继续或停止已配置的程序,7,IMC100_PrgCtrl
+控制,BackStartLine,BackStartLine,工程返回启动行,8,IMC100_BackStartLine
+控制,Set_Vel,Set_Vel <百分比1..100>,设置当前运行全局速度,9,IMC100_Set_Vel
+控制,Set_AccRamp,Set_AccRamp <参数1> <参数2>,设置数据流模式运动段的加加速度,10,IMC100_Set_AccRamp
+控制,Set_RapidMove,Set_RapidMove <参数1> <参数2>,设置最优轨迹规划,11,IMC100_Set_RapidMove
+控制,Set_Flymode,Set_Flymode <参数1> <参数2>,设置运动指令过渡模式（暂时设置无效）,12,IMC100_Set_FlyMode
+控制,Set_Flypress,Set_Flypress <参数1> <参数2>,设置固定路径的过渡应力（暂时设置无效）,13,IMC100_Set_FlyPress
+控制,Dsmode,Dsmode ON / Dsmode OFF / Dsmode PAUSE / Dsmode CONTINUE,控制数据流模式,14,IMC100_DsMode
+控制,Set_DO,Set_DO <输出索引> <0|1>,设置指定数字输出的通断状态,15,IMC100_Set_DO
+控制,Set_Slewmode,Set_Slewmode <参数1>,设置 Scara 机器人 J4 或标准 6 关节机器人的 J6 旋转优化方式,16,IMC100_Set_SlewMode
+控制,Set_DOGroup,Set_DOGroup <参数1> <参数2>,设置一组 DO 状态,17,IMC100_Set_DOGroup
+控制,Set_DA,Set_DA <参数1> <参数2>,按序号设置 DA 输出值,18,IMC100_Set_DA
+控制,InchMode,InchMode ON / InchMode OFF,切换寸动模式,19,IMC100_InchMode
+控制,Set_InchStep,Set_InchStep <参数1>,设置寸动运行的步长等级,20,IMC100_Set_InchStep
+控制,AxisJog,AxisJog <轴号1..6> <-1|0|1>,手动持续点动，方向 0 表示停止,21,IMC100_AxisJog
+控制,AxisInch,AxisInch <轴号> <-1|0|1>,手动寸动,22,IMC100_AxisInch
+控制,PoseAlign,PoseAlign <参数1> <参数2>,姿态校准 ( 适用于六关节机器人）,23,IMC100_PoseAlign
+控制,Set_ActiveMechUnit,Set_ActiveMechUnit <参数1>,设置手动模式运动的激活机械单元,24,IMC100_Set_ActiveMechUnit
+控制,Set_TeachCoordinate,Set_TeachCoordinate ON / Set_TeachCoordinate OFF,打开协调开关,26,IMC100_Set_TeachCoordinate
+控制,Home,Home <参数1>,回到指定工作原点,28,IMC100_Home
+控制,Set_DynamicBrake,Set_DynamicBrake <参数1>,设置动态制动开关,29,IMC100_Set_DynamicBrake
+控制,MovJGP,MovJGP GP<点号> <参数2> <参数3> / MovJGP GP<点号> <参数2> <参数3> <结构参数4>,关节插补至指定全局点,31、34,IMC100_MovJ_P、IMC100_MovJ_P_IO
+控制,MovLGP,MovLGP GP<点号> <参数2> <参数3> / MovLGP GP<点号> <参数2> <参数3> <结构参数4>,直线插补至指定全局点,32、35,IMC100_MovL_P、IMC100_MovL_P_IO
+控制,MovCGP,MovCGP GP<点号> GP<点号> <参数3> <参数4> / MovCGP GP<点号> GP<点号> <参数3> <参数4> <结构参数5>,按全局中间点和终点执行圆弧插补,33、36,IMC100_MovC_P、IMC100_MovC_P_IO
+控制,MovJRobP,MovJRobP <结构参数1> <组合参数2> <参数3> <参数4> <组合参数5>,关节插补方式运动到指定值的位置点，同时控制对应 IO,37,IMC100_MovJ_RobPos
+控制,MovLRobP,MovLRobP <结构参数1> <组合参数2> <参数3> <参数4> <组合参数5>,直线插补方式运动到指定值的位置点，同时控制对应 IO,38,IMC100_MovL_RobPos
+控制,MovCRobP,MovCRobP <结构参数1> <结构参数2> <组合参数3> <参数4> <参数5> <组合参数6>,圆弧插补方式运动到指定值的位置点，同时控制对应 IO,39,IMC100_MovC_RobPos
+控制,JumpRobP,JumpRobP <结构参数1> <组合参数2> <参数3> <参数4> <组合参数5>,跳跃插补方式运动到指定值的位置点，同时控制对应 IO,40,IMC100_Jump_RobPos
+控制,JumpLRobP,JumpLRobP <结构参数1> <组合参数2> <参数3> <参数4> <组合参数5>,直线跳跃插补方式运动到指定值的位置点，同时控制对应 IO,41,IMC100_JumpL_RobPos
+控制,JumpGP,JumpGP GP<点号> <参数2> <参数3> / JumpGP GP<点号> <参数2> <参数3> <结构参数4>,跳跃插补至指定全局点,42、44,IMC100_Jump_P、IMC100_Jump_P_IO
+控制,JumpLGP,JumpLGP GP<点号> <参数2> <参数3> / JumpLGP GP<点号> <参数2> <参数3> <结构参数4>,直线跳跃插补至指定全局点,43、45,IMC100_JumpL_P、IMC100_JumpL_P_IO
+控制,MovJAbsRobJP,MovJAbsRobJP <关节与外部轴结构> <速度结构> <精度> <IO组数> [IO参数],关节插补方式运动到指定值的位置点，同时控制对应 IO,46,IMC100_MovJAbs_RobJPos
+控制,MovJAbsRobIndexJP,MovJAbsRobIndexJP GJP<点号> <组合参数2> <参数3> <参数4> <组合参数5>,关节插补方式运动到指定序号的全局关节点，同时控制对应 IO,47,IMC100_MovJAbs_JP
+控制,IndCMove,IndCMove <参数1> <参数2> <参数3> <参数4> <参数5>,独立轴连续运动,48,IMC100_IndCMove
+控制,IndSpeed,IndSpeed <参数1> <参数2>,检测独立轴是否达到设定速度,49,IMC100_IndSpeed
+控制,IndResetOld,IndResetOld <参数1> <参数2>,"重置独立轴，将独立轴切换为正常模式 , 轴的圈数保留",50,IMC100_IndResetOld
+控制,IndReset,IndReset <参数1> <参数2> <参数3> <参数4>,"重置独立轴，将独立轴切换为正常模式 , 轴的圈数根据 RefPos 与 Direction 调整",51,IMC100_IndReset
+控制,Set_ActiveMechUnitPosFormat,Set_ActiveMechUnitPosFormat <参数1>,设置激活的机械单元的位置显示格式,57,IMC100_Set_ActiveMechUnitPosFormat
+控制,Set_StrPara,Set_StrPara <结构参数1>,设置结构参数 ( 参数个数为 6 ，有效参数与机型有关，对于 SCARA 后两个参数无意义，可填充 0),114,IMC100_Set_StrPara
+控制,Set_StrParaComp,Set_StrParaComp <结构参数1>,设置结构补偿参数,116,IMC100_Set_StrParaComp
+控制,Set_RdctRatio,Set_RdctRatio <结构参数1>,设置减速比,118,IMC100_Set_RdctRatio
+控制,Set_CpParaM,Set_CpParaM <结构参数1>,设置主耦合参数,120,IMC100_Set_CpParaM
+控制,Set_CpParaS,Set_CpParaS <结构参数1>,设置从耦合参数,122,IMC100_Set_CpParaS
+控制,Set_HomeJPos,Set_HomeJPos <参数1> <组合参数2> <组合参数3>,设置指定工作原点,124,IMC100_Set_HomeJPos
+控制,Set_ZeroPos,Set_ZeroPos <结构参数1>,设置绝对零点值,126,IMC100_Set_ZeroPos
+控制,Set_StepMotionJ,Set_StepMotionJ <参数1>,设置寸动的自定义关节步长,129,IMC100_Set_StepMotionJ
+控制,Set_StepMotionL,Set_StepMotionL <参数1>,设置寸动的自定义线性步长,131,IMC100_Set_StepMotionL
+控制,Set_StepMotionR,Set_StepMotionR <参数1>,设置寸动的自定义姿态步长,133,IMC100_Set_StepMotionR
+控制,Set_TeachVelLimJ,Set_TeachVelLimJ <结构参数1>,设置手动模式运动时关节速度限制,135,IMC100_Set_TeachVelLimJ
+控制,Set_TeachVelLimL,Set_TeachVelLimL <结构参数1>,设置手动模式运动时直角坐标下速度限制,137,IMC100_Set_TeachVelLimL
+控制,Set_TeachAccLimJ,Set_TeachAccLimJ <结构参数1>,设置手动模式运动时关节加速度限制,139,IMC100_Set_TeachAccLimJ
+控制,Set_TeachAccLimL,Set_TeachAccLimL <结构参数1>,设置手动模式运动时直角坐标下加速度限制,141,IMC100_Set_TeachAccLimL
+控制,Set_RunVelLimJ,Set_RunVelLimJ <结构参数1>,设置运行关节速度限制,143,IMC100_Set_RunVelLimJ
+控制,Set_RunVelLimL,Set_RunVelLimL <结构参数1>,设置运行直角坐标下速度限制,145,IMC100_Set_RunVelLimL
+控制,Set_RunAccLimJ,Set_RunAccLimJ <结构参数1>,设置运行关节加速度限制,147,IMC100_Set_RunAccLimJ
+控制,Set_RunAccLimL,Set_RunAccLimL <结构参数1>,设置运行直角坐标下加速度限制,149,IMC100_Set_RunAccLimL
+控制,Set_StopDecLimJ,Set_StopDecLimJ <结构参数1>,设置停止关节减速度限制,151,IMC100_Set_StopDecLimJ
+控制,Set_StopDecLimL,Set_StopDecLimL <结构参数1>,设置停止直角坐标下减速度限制,153,IMC100_Set_StopDecLimL
+控制,Set_ZonePara,Set_ZonePara <结构参数1>,设置过渡精度参数,155,IMC100_Set_ZonePara
+控制,Set_AxisNLim,Set_AxisNLim <参数1> <参数2>,设置 指定轴负限位,157,IMC100_Set_AxisNLim
+控制,Set_AxisPLim,Set_AxisPLim <参数1> <参数2>,设置 指定轴正限位,159,IMC100_Set_AxisPLim
+控制,Set_ToolData,Set_ToolData <参数1> <组合参数2> <组合参数3> <组合参数4>,设置工具坐标系参数,161,IMC100_Set_ToolData
+控制,Set_WobjData,Set_WobjData <参数1> <组合参数2> <组合参数3> <组合参数4>,设置工件坐标系参数,163,IMC100_Set_WobjData
+控制,Set_ToolCNum,Set_ToolCNum <参数1>,设置当前工具坐标系号,165,IMC100_Set_ToolCNum
+控制,Set_WobjNum,Set_WobjNum <参数1>,设置系统激活的工件号,167,IMC100_Set_WobjNum
+控制,Set_CoordType,Set_CoordType <参数1>,设置当前坐标系类型,168,IMC100_Set_CoordType
+控制,Set_Interf,Set_Interf <参数1> <结构参数2>,设置指定干涉区 边界坐标,170,IMC100_Set_Interf
+控制,Set_CurInterf,Set_CurInterf <参数1>,设置当前激活的干涉区编号,172,IMC100_Set_CurInterf
+控制,Set_JumpPara,Set_JumpPara <结构参数1>,设置当期跳跃运动的高度参数,174,IMC100_Set_JumpPara
+控制,Set_PalletPara,Set_PalletPara <组合参数1>,设置托盘参数,176,IMC100_Set_PalletPara
+控制,Clear_PalletPara,Clear_PalletPara,清空托盘参数,177,IMC100_Clear_PalletPara
+控制,SavePara,SavePara,保存系统参数，掉电可存储,180,IMC100_SavePara
+控制,RecoverPara,RecoverPara,还原系统参数（上一次保存操作后的参数）,181,IMC100_RecoverPara
+控制,Set_RobJP,Set_RobJP <参数1> <组合参数2> <组合参数3>,设置 JP 位置点的位置参数,183,IMC100_Set_RobJP
+控制,Set_RobJPHere,Set_RobJPHere <参数1>,用当前点位的参数设置全局关节位置参数,184,IMC100_Set_RobJPHere
+控制,Set_RobP,Set_RobP <参数1> <组合参数2> <组合参数3> <组合参数4>,设置 P 位置点的位置参数,186,IMC100_Set_RobP
+控制,Set_RobPToFile,Set_RobPToFile <参数1> <组合参数2> <组合参数3> <组合参数4> <参数5>,设置 指定文件的 P 位置点的位置参数,188,IMC100_Set_RobPToFile
+控制,Set_RobPHere,Set_RobPHere <参数1>,用当前点位的参数设置全局位置参数,190,IMC100_Set_RobPHere
+控制,Set_RobPHereToFile,Set_RobPHereToFile <参数1> <参数2>,用当前点位的参数设置指定文件的全局位置参数,191,IMC100_Set_RobPHereToFile
+控制,Set_SpeedLimitSwitch,Set_SpeedLimitSwitch <参数1>,设置控制器限速开关状态,196,IMC100_Set_SpeedLimitSwitch
+控制,Set_PR,Set_PR <参数1> <结构参数2>,设置全局偏移变量 PR,198,IMC100_Set_PRVar
+控制,Set_B,Set_B <参数1> <参数2>,设置全局数值变量 B 的值,200,IMC100_Set_B
+控制,Set_R,Set_R <参数1> <参数2>,设置全局数值变量 R 的值,202,IMC100_Set_R
+控制,Set_D,Set_D <参数1> <参数2>,设置全局数值变量 D 的值,204,IMC100_Set_D
+控制,Set_ModbusCoil,Set_ModbusCoil <参数1> <参数2> <参数3>,写入指定地址的 Modbus 线圈,206,IMC100_Set_ModbusCoil
+控制,Set_ModbusReg,Set_ModbusReg <参数1> <参数2> <参数3> <结构参数4> / Set_ModbusReg <参数1> <参数2> <参数3> <参数4>,写入指定地址的 Modbus 寄存器,208、210,IMC100_Set_ModbusRegUshort、IMC100_Set_ModbusRegFloat
+控制,Set_UserAlarm,Set_UserAlarm <参数1> <结构参数2>,设置指定的自定义报警,216,IMC100_Set_UserAlarm
+控制,Set_SysTime,Set_SysTime <参数1>,设置系统时间,225,IMC100_Set_SysTime
+控制,Latch,Latch ON / Latch OFF,切换锁存状态,226,IMC100_LatchEnable
+控制,Clr_LatchPos,Clr_LatchPos,清除锁存位置,230,IMC100_Clr_LatchPos
+控制,Set_CollModeAndAction,Set_CollModeAndAction <参数1> <参数2>,设置数据流模式下碰撞检测功能开关以及碰撞报警后触发的动作,231,IMC100_Set_CollModeAndAction
+控制,Set_AxisCollMode,Set_AxisCollMode <参数1> <参数2>,设置数据流模式下单轴的碰撞检测开关,233,IMC100_Set_AxisCollMode
+控制,Set_AxisCollLevel,Set_AxisCollLevel <参数1> <参数2>,设置数据流模式下单轴的碰撞检测灵敏度,235,IMC100_Set_AxisCollLevel
+控制,Set_TeachModeCollAction,Set_TeachModeCollAction <参数1>,设置手动模式的碰撞报警后触发的动作,237,IMC100_Set_TeachModeCollAction
+控制,Set_TeachModeAxisCollLevel,Set_TeachModeAxisCollLevel <参数1> <参数2>,设置手动模式的碰撞检测灵敏度,239,IMC100_Set_TeachModeAxisCollLevel
+控制,Set_PlayBackModeCollAction,Set_PlayBackModeCollAction <参数1>,设置自动模式的碰撞报警后触发的动作,241,IMC100_Set_PlayBackModeCollAction
+控制,Set_PlayBackModeAxisCollLevel,Set_PlayBackModeAxisCollLevel <参数1> <参数2>,设置自动模式的碰撞检测灵敏度,243,IMC100_Set_PlayBackModeAxisCollLevel
+控制,Set_BindTcpSpeedValue,Set_BindTcpSpeedValue <参数1> <参数2> <参数3> <参数4> <参数5>,将线速度模拟量输出绑定到 DA[num],246,IMC100_Set_BindTcpSpeedValue
+控制,Close_BindTcpSpeed,Close_BindTcpSpeed <参数1>,解除线速度模拟量 DA[num] 的绑定,248,IMC100_Close_BindTcpSpeed
+控制,Set_TraceRecoverMode,Set_TraceRecoverMode <参数1>,设置轨迹恢复阈值设置模式,250,IMC100_Set_TraceRecoverMode
+控制,Set_VarTraceRecoverParams,Set_VarTraceRecoverParams <参数1> <参数2> <参数3> <参数4> <参数5>,设置自动或手动下，轨迹恢复阈值参数,252,IMC100_Set_VarTraceRecoverParams
+控制,Set_InterferZoneActStat,Set_InterferZoneActStat <参数1> <参数2>,设置激活的干涉区,254,IMC100_Set_InterferZoneActStat
+控制,Set_InterferZonePara,Set_InterferZonePara <参数1> <组合参数2>,设置干涉区参数,260,IMC100_Set_InterferZonePara
+控制,Set_InterferToolActNum,Set_InterferToolActNum <参数1>,激活监控对象,262,IMC100_Set_InterferToolActNum
+控制,Set_InterferToolPara,Set_InterferToolPara <参数1> <参数2> / Set_InterferToolPara <参数1> <组合参数2>,设置监控对象参数,264,IMC100_Set_InterferToolPara
+控制,SetMemRobP,SetMemRobP <参数1> <组合参数2> <组合参数3> <组合参数4>,设置 P 位置点的位置参数,266,IMC100_Set_MemRobP
+控制,SetMemRobJP,SetMemRobJP <参数1> <组合参数2> <组合参数3>,设置 JP 位置点的位置参数,267,IMC100_Set_MemRobJP
+控制,Set_CollDist,Set_CollDist <参数1>,设置数据流模式下碰撞报警的回退距离,268,IMC100_Set_CollDist
+控制,Set_TeachModeCollDist,Set_TeachModeCollDist <参数1>,设置手动模式下碰撞报警的回退距离,270,IMC100_Set_TeachModeCollDist
+控制,Set_PlayBackModeCollDist,Set_PlayBackModeCollDist <参数1>,设置自动模式下碰撞报警的回退距离,272,IMC100_Set_PlayBackModeCollDist
+控制,pulse,pulse <参数1> <参数2> <参数3>,触发脉冲,274,IMC100_Pulse
+控制,set_acc,set_acc <参数1> <参数2>,设置全局加速度,275,IMC100_Set_Acc
+控制,set_gripload,set_gripload <参数1>,设置夹持负载编号,277,IMC100_Set_GripLoad
+控制,Set_DiagnsisItem,Set_DiagnsisItem <参数1> <参数2>,设置系统诊断启动参数,279,IMC100_Set_DiagnosisItem
+控制,Set_DiagnosisSave,Set_DiagnosisSave,触发系统诊断保存操作,281,IMC100_Set_DiagnosisSave
+控制,set_offsetmode,set_offsetmode <参数1>,选择偏移求解方式,285,IMC100_Set_OffSetMode
+控制,Set_SupplementaryStrParamComp,Set_SupplementaryStrParamComp <参数1> <参数2> <参数3> <参数4>,设置补偿参数,286,IMC100_Set_SupplementaryStrParamComp
+会话,AcqPermit,AcqPermit,请求本连接的普通控制许可,220,IMC100_AcqPermit
+会话,RemovePermit,RemovePermit,停止数据流、去使能并确认静止后释放本连接的许可,221,IMC100_RemovePermit
+会话,UserLogin,UserLogin <级别0..3>,按级别登录，随后通过密码提示输入密码,223,IMC100_UserLogin
+会话,UserLogout,UserLogout,退出当前用户级别,224,IMC100_UserLogout
